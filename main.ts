@@ -1,5 +1,2 @@
-const fs = require('fs');
-const inputName = fs.readdirSync('/input')[0];
-const body = fs.readFileSync('/input/' + inputName, 'utf8').replace(/.+\n/, '');
-const encoded = body.replace(/(.)\1*/g, run => run.length + run[0]);
-fs.writeFileSync('/output/' + inputName.replace(/in$/, 'out'), encoded);
+[b]=require('fs').readdirSync('/input')
+require('fs').writeFileSync('/output/'+b.replace(/..$/,'out'),require('fs').readFileSync('/input/'+b,'utf8').replace(/.+\n/,'').replace(/(.)\1*/g,b=>b.length+b[0]))
